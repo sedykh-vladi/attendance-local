@@ -1,0 +1,21 @@
+# Deny by default: only reviewed source files are eligible for git.
+*
+!/.gitignore
+!/README.md
+!/converter.py
+!/engine.py
+!/exporter.py
+!/groups.py
+!/index.html
+!/local_launcher.py
+!/requirements-converter.txt
+!/security.py
+!/server.py
+!/settings.py
+!/test_api.py
+!/test_converter.py
+!/test_engine.py
+!/test_security.py
+!/Запустить Attendance.command
+!/Локальная работа.md
+!/Резервная копия.command
